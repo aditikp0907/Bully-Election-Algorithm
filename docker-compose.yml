@@ -1,0 +1,54 @@
+services:
+  node0:
+    build: .
+    container_name: node0
+    command: python bully.py
+    environment:
+      - ID=0
+    hostname: node0
+    networks:
+      - bullynet
+
+  node1:
+    build: .
+    container_name: node1
+    command: python bully.py
+    environment:
+      - ID=1
+    hostname: node1
+    networks:
+      - bullynet
+
+  node2:
+    build: .
+    container_name: node2
+    command: python bully.py
+    environment:
+      - ID=2
+    hostname: node2
+    networks:
+      - bullynet
+
+  node3:
+    build: .
+    container_name: node3
+    command: python bully.py
+    environment:
+      - ID=3
+    hostname: node3
+    networks:
+      - bullynet
+
+  node4:
+    build: .
+    container_name: node4
+    command: python bully.py
+    environment:
+      - ID=4
+    hostname: node4
+    networks:
+      - bullynet
+
+networks:
+  bullynet:
+    driver: bridge
